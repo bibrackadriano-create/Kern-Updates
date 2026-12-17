@@ -1,0 +1,13 @@
+{
+  "version": "1.2",
+  "versionCode": 3,
+  "changes": [
+    "Neu: Updates direkt im Programm wie bei FindMe – eigener Updates-Reiter",
+    "Nach Updates suchen, Jetzt aktualisieren und Kern neu starten per Knopf, keine neue ZIP nötig",
+    "Roter Punkt am Updates-Reiter, wenn eine neue Version da ist",
+    "Daten, Addons, Notizen, Erinnerungen und Schlüssel bleiben bei jedem Update erhalten",
+    "Sicherheit: nur festes GitHub-Repository Kern-Updates, SHA-256-Prüfung"
+  ],
+  "zipUrl": "https://raw.githubusercontent.com/bibrackadriano-create/Kern-Updates/main/Kern.zip",
+  "sha256": "573add23a912b52e0912591d5fcf133f6eb080b6d5e540854dfd838f9f15a6bb"
+}
